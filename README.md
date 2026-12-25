@@ -1,24 +1,30 @@
 # JP Automotive Group LLC
 
-**Sacramento, California, USA** · [English](https://jpautomotivegroup.com/) · [Русский](https://jpautomotivegroup.com/ru/)
+**Сакраменто, Калифорния · Sacramento, California, USA** · [Русский](https://jpautomotivegroup.com/ru/) · [English](https://jpautomotivegroup.com/)
 
-We help private buyers and dealers source cars at US auctions, including **Copart and IAA**. We work with all makes and specialize in Tesla and other electric vehicles. We also sell vehicles in the United States.
+## Подбор авто в США и доставка в Европу
 
-For vehicles purchased through JP, we offer collision repairs and preparation at our Sacramento workshop and arrange international shipping, including to Europe. Before bidding, we check the proposed route and agree on a maximum bid with you.
+**Как купить авто на аукционе в США?** Помогаем частным покупателям и дилерам подобрать автомобиль, проверить лот и принять участие в торгах. Работаем со всеми марками, специализируемся на Tesla и других электромобилях. Также продаём автомобили в США.
 
-**Have a lot in mind?** Send the auction link, your budget and the delivery city. If you are still looking, tell us the make, model and year. We will review your request free of charge. Detailed sourcing and lot checks begin after we sign an agreement and confirm the initial payment.
+**Уже выбрали лот на Copart, IAA или Manheim?** Пришлите ссылку, бюджет и город доставки. Если лота пока нет, укажите марку, модель и год. Бесплатно рассмотрим заявку и предварительно оценим, насколько покупка вписывается в бюджет. Подбор и детальную проверку лотов начинаем после заключения договора и подтверждения первого взноса.
 
-[Discuss a vehicle](https://jpautomotivegroup.com/#request) · [Обсудить покупку](https://jpautomotivegroup.com/ru/#request) · [WhatsApp](https://wa.me/19166187197)
+**Как определить максимальную ставку?** Если хотите купить авто из США, оставьте в бюджете запас на сборы аукциона, перевозку и возможный ремонт. До торгов проверим маршрут и согласуем с вами предельную ставку. Если выиграть не получилось, можно выбрать другой лот.
 
-## Покупка автомобилей в США и доставка в Европу
+**Ремонт и доставка автомобилей из США.** Для машин, купленных через JP, можно согласовать кузовной ремонт и подготовку в нашей мастерской в Сакраменто, а также международную доставку, в том числе в Европу.
 
-Помогаем частным покупателям и дилерам подобрать и купить автомобиль на аукционах США, включая **Copart и IAA**. Работаем со всеми марками, специализируемся на Tesla и других электромобилях. Также продаём автомобили в США.
+[Обсудить покупку](https://jpautomotivegroup.com/ru/#request) · [WhatsApp](https://wa.me/19166187197) · [Discuss a vehicle](https://jpautomotivegroup.com/#request)
 
-Для машин, купленных через JP, можно согласовать кузовной ремонт и подготовку в нашей мастерской в Сакраменто, а также международную доставку, в том числе в Европу. До торгов проверим маршрут и согласуем с вами предельную ставку.
+## US car auctions and shipping to Europe
 
-**Уже выбрали лот?** Пришлите ссылку, бюджет и город доставки. Если лота пока нет, укажите марку, модель и год. Заявку рассмотрим бесплатно. Подбор и детальную проверку лотов начинаем после заключения договора и подтверждения первого взноса.
+**How do I buy a car at a US auction?** We help private buyers and dealers find a car, review the auction lot and bid. We work with all makes and specialize in Tesla and other electric vehicles. We also sell cars in the United States.
 
-## Services and projects · Услуги и проекты
+**Found a car on Copart, IAA or Manheim?** Send the lot link, your budget and the delivery city. If you are still looking, tell us the make, model and year. We review your request free of charge and assess whether the car fits your budget. Detailed sourcing and lot checks begin after we sign an agreement and confirm the initial payment.
+
+**How much should I bid?** Allow for auction fees, transport and possible repairs in your budget. Before bidding, we check the route and agree on a maximum bid with you. If you don’t win, you can choose another lot.
+
+**Repairs and vehicle export from the USA.** For cars bought through JP, we offer collision repairs and preparation at our Sacramento workshop and arrange international shipping, including to Europe.
+
+## Услуги и проекты · Services and projects
 
 | English | Русский |
 | --- | --- |
@@ -31,7 +37,7 @@ For vehicles purchased through JP, we offer collision repairs and preparation at
 | [Customer projects](https://jpautomotivegroup.com/projects/) | [Проекты клиентов](https://jpautomotivegroup.com/ru/projects/) |
 | [Tesla Model S Plaid · From IAA to pickup](https://jpautomotivegroup.com/projects/tesla-model-s-plaid-2023/) | [Tesla Model S Plaid · От аукциона до выдачи](https://jpautomotivegroup.com/ru/projects/tesla-model-s-plaid-2023/) |
 
-## Contact · Контакты
+## Контакты · Contact
 
 **JP Automotive Group LLC**  
 [2529 Connie Dr, Suite 15, Sacramento, CA 95815, USA](https://www.google.com/maps/place/JP+Automotive+Group+LLC/data=!4m2!3m1!1s0x809ad94f3554b35f:0xbb966b88ccde7892)
